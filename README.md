@@ -10,17 +10,17 @@ Computer Science student at Tanta University (Faculty of Computers and Informati
 
 | Project | What it is | My role |
 | --- | --- | --- |
-| [Argos SIP](https://github.com/Mostafa1Elgamal/argos-sip) | Graduation project: a scientific-integrity platform for Arabic manuscripts — similarity checking, AI-use indicators, and citation verification (Next.js, FastAPI, PostgreSQL/pgvector) | Repository maintainer and backend (`apps/api`) co-owner; I set up the repo structure, CODEOWNERS, and review/merge team pull requests |
-| [Tanta FCIS Graduation Project Team Management System](https://github.com/Mostafa1Elgamal/Tanta-FCIS-Graduation-Project-Team-Management-System) | Team-formation and supervision platform for graduation projects, with role-based dashboards for students, supervisors, and admins — [live demo](https://tanta-fcis-graduation-project-team-m.vercel.app) | Full-stack development across the Next.js client and the Express/MongoDB API (JWT auth, real-time updates with Socket.IO) |
-| [IWMS](https://github.com/Mostafa1Elgamal/IWMS) | Integrated Workshop Management System: job cards, customers, inventory, invoicing, and role-based access (React, Express, MongoDB) | Full-stack development |
-| [Smart Emergency Pathfinding System](https://github.com/Mostafa1Elgamal/Smart-Emergency-Pathfinding-System) | Python/Tkinter simulation comparing A*, Dijkstra, BFS, and DFS for emergency-vehicle routing on a city grid | Solo project |
+| [Argos SIP](https://github.com/Mostafa1Elgamal/argos-sip) | Graduation project (team): evidence-based screening of Arabic research manuscripts for citation and reference problems — React + Express + FastAPI monorepo | Repository maintainer and backend (`apps/api`) co-owner; I set up the repo structure and CODEOWNERS, and review/merge team pull requests |
+| [Tanta FCIS Graduation Project Team Management System](https://github.com/Mostafa1Elgamal/Tanta-FCIS-Graduation-Project-Team-Management-System) | Team-formation and supervision platform for graduation projects, with role-based dashboards for students, supervisors, and admins — [live demo](https://tanta-fcis-graduation-project-team.vercel.app) | Sole contributor: full-stack development across the Next.js client and the Express/MongoDB API (JWT auth, real-time updates with Socket.IO) |
+| [Smart Emergency Pathfinding System](https://github.com/Mostafa1Elgamal/Smart-Emergency-Pathfinding-System) | Python/Pygame simulation comparing BFS, DFS, IDS, UCS, A*, and Hill Climbing for ambulance routing, plus a genetic-algorithm TSP solver | Coursework project (sole contributor to this repo) |
+| [IWMS](https://github.com/Mostafa1Elgamal/IWMS) | Integrated Workshop Management System: React/TypeScript dashboard UI with an Express/MongoDB backend — job cards, customers, inventory, invoicing | Sole contributor |
 
 ## Tech I work with
 
 - **Frontend:** TypeScript, React, Next.js, Tailwind CSS
-- **Backend:** Node.js, Express, REST APIs, JWT authentication, Socket.IO, FastAPI (in Argos SIP)
+- **Backend:** Node.js, Express, REST APIs, JWT authentication, Socket.IO
 - **Data:** MongoDB, PostgreSQL
-- **Tools:** Git & GitHub (branches, pull requests, code review), Vercel, Docker basics
+- **Tools:** Git & GitHub (branches, pull requests, code review), Vercel
 
 ## Currently
 
